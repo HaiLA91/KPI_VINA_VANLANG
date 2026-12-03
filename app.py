@@ -613,4 +613,4 @@ with tab4g:
 
 with tab3g:
     render_cell_details(df_3g_prep, active_kpis_3g, cols_3g, "3G")
-# AUTO_REBOOT_TIME: 1795855844.4279346
+# AUTO_REBOOT_TIME: 1796291070.187584
